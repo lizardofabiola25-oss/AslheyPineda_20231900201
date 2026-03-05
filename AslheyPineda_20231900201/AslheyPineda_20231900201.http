@@ -1,0 +1,6 @@
+@AslheyPineda_20231900201_HostAddress = http://localhost:5212
+
+GET {{AslheyPineda_20231900201_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
